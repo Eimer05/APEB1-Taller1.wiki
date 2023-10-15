@@ -21,7 +21,7 @@ Instalar el JDK:
 
 2.Instalacion de IDE
 
-Descargamos el IDE(Integrate Develop Environment): https://netbeans.apache.org/download/index.html
+Descargamos el IDE (Integrate Develop Environment): https://netbeans.apache.org/download/index.html
 
 
 
