@@ -13,6 +13,12 @@ Instalar el JDK:
 
 [![Captura-de-pantalla-2023-10-13-135156.png](https://i.postimg.cc/cCXXhDVp/Captura-de-pantalla-2023-10-13-135156.png)](https://postimg.cc/sGGYDJfm)
 
+
+
+
+
+
+
 2.Instalacion de IDE
 
 Descargamos el IDE(Integrate Develop Environment): https://netbeans.apache.org/download/index.html
@@ -24,5 +30,7 @@ Descargamos el IDE(Integrate Develop Environment): https://netbeans.apache.org/d
 
 
 
+[![Captura-de-pantalla-2023-10-14-215243.png](https://i.postimg.cc/28v5qVZf/Captura-de-pantalla-2023-10-14-215243.png)](https://postimg.cc/xcfQhj5s)
 
-![]([![Captura-de-pantalla-2023-10-13-135156.png](https://i.postimg.cc/cCXXhDVp/Captura-de-pantalla-2023-10-13-135156.png)](https://postimg.cc/sGGYDJfm))
+
+
