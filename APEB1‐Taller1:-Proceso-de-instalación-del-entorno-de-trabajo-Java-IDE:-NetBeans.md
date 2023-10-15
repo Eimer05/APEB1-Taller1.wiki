@@ -1,6 +1,6 @@
 DATOS ACADEMICOS    
-Asignatura:    
-Estudiante:
+Asignatura:   Inducción a la Programación   
+Estudiante:   Eimer Armijos 
 
 1. INSTALACION DE LENGUAJE DE ALTO NIVEL: JAVA 
 
@@ -10,3 +10,19 @@ Instalar el JDK:
 
 
 
+
+[![Captura-de-pantalla-2023-10-13-135156.png](https://i.postimg.cc/cCXXhDVp/Captura-de-pantalla-2023-10-13-135156.png)](https://postimg.cc/sGGYDJfm)
+
+2.Instalacion de IDE
+
+Descargamos el IDE(Integrate Develop Environment): https://netbeans.apache.org/download/index.html
+
+
+
+
+
+
+
+
+
+![]([![Captura-de-pantalla-2023-10-13-135156.png](https://i.postimg.cc/cCXXhDVp/Captura-de-pantalla-2023-10-13-135156.png)](https://postimg.cc/sGGYDJfm))
